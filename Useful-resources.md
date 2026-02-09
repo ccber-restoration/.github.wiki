@@ -1,4 +1,4 @@
-# Some go-to resources for working with data for restoration research
+_Some go-to resources for working with data for restoration research_
 
 
 # Spreadsheet best practices

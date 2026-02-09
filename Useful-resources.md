@@ -1,7 +1,7 @@
 _Some go-to resources for working with data for restoration research_
 
 
-# Spreadsheet best practices
+## Spreadsheet best practices
 * Broman, K. W., & Woo, K. H. (2018). Data Organization in Spreadsheets. The American Statistician, 72(1), 2–10. https://doi.org/10.1080/00031305.2017.1375989
 * https://ecorepsci.github.io/reproducible-science/spreadsheets.html
 

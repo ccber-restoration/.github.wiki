@@ -25,3 +25,6 @@ Swirl (R package that is essentially an interactive tutorial): https://swirlstat
 
 ## Project-based workflows
 * Classic Jenny Bryan blog post: https://www.tidyverse.org/blog/2017/12/workflow-vs-script/ 
+
+## Spatial Data
+* Spatial Data Science with applications in R (online book): https://r-spatial.org/book/

@@ -23,8 +23,12 @@ Swirl (R package that is essentially an interactive tutorial): https://swirlstat
 * R Graph Gallery: gallery of figures and the R code used to create them: https://r-graph-gallery.com/ 
 * Fundamentals of Data Visualization (free online book): https://clauswilke.com/dataviz/
 
-## Project-based workflows
+## Project-oriented workflows
 * Classic Jenny Bryan blog post: https://www.tidyverse.org/blog/2017/12/workflow-vs-script/ 
 
 ## Spatial Data
 * Spatial Data Science with applications in R (online book): https://r-spatial.org/book/
+
+## Tidy Models
+* Tidy Modeling with R (online book): https://www.tmwr.org/
+

@@ -22,6 +22,7 @@ Swirl (R package that is essentially an interactive tutorial): https://swirlstat
 ## Data visualization:
 * R Graph Gallery: gallery of figures and the R code used to create them: https://r-graph-gallery.com/ 
 * Fundamentals of Data Visualization (free online book): https://clauswilke.com/dataviz/
+* ggplot2 online book (3rd edition): https://ggplot2-book.org/
 
 ## Project-oriented workflows
 * Classic Jenny Bryan blog post: https://www.tidyverse.org/blog/2017/12/workflow-vs-script/ 

@@ -15,6 +15,8 @@ Some sources of authoritative/up-to-date species names:
   - AOS checklist of North American birds: https://checklist.americanornithology.org/
   - eBird/Clements checklist: https://www.birds.cornell.edu/clementschecklist/
   - AviList https://www.avilist.org/checklist/v2025/
+  - Avibase has useful tools for comparing different taxonomies: https://avibase.bsc-eoc.org/compare.jsp?
+
 
 Some tools for standardizing taxonomic names (not a comprehensive list):
 

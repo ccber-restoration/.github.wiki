@@ -23,7 +23,7 @@ use one of the following (should only have minor differences):
   - AviList https://www.avilist.org/checklist/v2025/
   - Avibase has useful tools for comparing different taxonomies: https://avibase.bsc-eoc.org/compare.jsp?
 
-# General tools. 
+# General tools: 
 
 Some tools for standardizing taxonomic names (not a comprehensive list):
 

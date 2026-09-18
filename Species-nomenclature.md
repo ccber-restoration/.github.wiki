@@ -3,10 +3,10 @@ Try to use standardized species names (and/or codes) in Cheadle Center data sets
 Some sources of authoritative/up-to-date species names:
 
 # Plants:    
-    - Calflora https://www.calflora.org/search.html  
-    - Jepson eFlora https://ucjeps.berkeley.edu/eflora/  
-      - see https://ucjeps.berkeley.edu/cgi-bin/get_JM_name_data 
-    -  For nationally-standardized species names (& codes), consider using USDA PLANTS list: https://plants.sc.egov.usda.gov/ 
+* Calflora https://www.calflora.org/search.html
+* Jepson eFlora https://ucjeps.berkeley.edu/eflora/  
+  -  see https://ucjeps.berkeley.edu/cgi-bin/get_JM_name_data 
+* For nationally-standardized species names (& codes), consider using USDA PLANTS list: https://plants.sc.egov.usda.gov/ 
 
     
 # California herp list:

@@ -33,3 +33,5 @@ Swirl (R package that is essentially an interactive tutorial): https://swirlstat
 ## Tidy Models
 * Tidy Modeling with R (online book): https://www.tmwr.org/
 
+## Data management
+

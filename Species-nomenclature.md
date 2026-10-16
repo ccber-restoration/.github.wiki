@@ -18,11 +18,18 @@ Some sources of authoritative/up-to-date species names:
 
 # Birds 
 
-use one of the following (should only have minor differences):
+UPDATE: As of 2026 eBird is adopting the unified, global AviList taxonomy.
+
+So using updated eBird/Clements taxonomy (from an updated downloaded spreadsheet or from an updated installation of the auk R package) should be equivalent to using AviList.
+
+But there is also an Avilist R package: https://cran.r-project.org/web/packages/avilistr/index.html
+
+Prior options that had minor differences:  
   - AOS checklist of North American birds: https://checklist.americanornithology.org/
   - eBird/Clements checklist: https://www.birds.cornell.edu/clementschecklist/
   - AviList https://www.avilist.org/checklist/v2025/
-  - Avibase has useful tools for comparing different taxonomies: https://avibase.bsc-eoc.org/compare.jsp?
+ 
+Avibase has useful tools for comparing different taxonomies: https://avibase.bsc-eoc.org/compare.jsp?
 
 # General tools: 
 

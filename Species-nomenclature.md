@@ -20,7 +20,7 @@ Some sources of authoritative/up-to-date species names:
 
 UPDATE: As of 2026 eBird is adopting the unified, global AviList taxonomy.
 
-So using updated eBird/Clements taxonomy (from an updated downloaded spreadsheet or from an updated installation of the auk R package) should be equivalent to using AviList.
+So using updated eBird/Clements taxonomy (from an updated downloaded spreadsheet or from an updated installation of the auk R package) should be equivalent to using AviList (https://www.avilist.org/)
 
 But there is also an Avilist R package: https://cran.r-project.org/web/packages/avilistr/index.html
 
